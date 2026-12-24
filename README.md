@@ -22,7 +22,7 @@ Termux tools by **JAMIL AHMED**
 ```bash
 pkg update && pkg upgrade -y
 pkg install python git -y
-git clone https://github.com/YOUR_USERNAME/jamil-toolbox.git
+git clone https://github.com/mdjamilahmedjim007-jpg/jamil-toolbox.git
 cd jamil-toolbox
 cp *.py ~/
 python3 ~/jamil_toolbox.py
